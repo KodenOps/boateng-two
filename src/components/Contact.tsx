@@ -26,8 +26,7 @@ export function Contact() {
             Chapter 06 — your turn
           </p>
           <h2 className="type-display mx-auto mt-5 max-w-3xl text-[clamp(2.5rem,7.6vw,5.4rem)] text-cream">
-            Let&apos;s give your brand
-            <br />
+            Let&apos;s give your brand{" "}
             <span className="relative inline-block">
               <span className="relative z-10 italic">a story.</span>
               <span className="absolute inset-x-1 bottom-[0.12em] -z-0 h-[0.26em] -rotate-1 bg-berry-deep/60" />

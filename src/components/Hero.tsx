@@ -32,7 +32,7 @@ export function Hero({ email }: { email: string }) {
             <span className="eyebrow text-[9px] text-ink/60">Paper edition · open for projects</span>
           </motion.div>
 
-          <h1 className="type-display text-[clamp(2.9rem,8.4vw,6.6rem)] text-ink">
+          <h1 className="type-display text-[clamp(2.7rem,6.2vw,5.2rem)] text-ink">
             <MaskLine delay={0.05}>
               <span className="inline-flex flex-wrap items-baseline gap-x-4">
                 Hi, I&apos;m

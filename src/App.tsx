@@ -76,27 +76,27 @@ export default function App() {
         <Story />
 
         <div className="bg-blush">
-          <TornDivider className="text-cream" height={46} />
+          <TornDivider className="text-cream" height={30} />
           <Cast />
         </div>
 
         <div className="bg-cream">
-          <TornDivider className="text-blush" height={46} />
+          <TornDivider className="text-blush" height={30} />
           <Powers />
         </div>
 
         <div className="bg-cream">
-          <TornDivider className="text-plum" height={46} />
+          <TornDivider className="text-plum" height={30} />
         </div>
         <Numbers />
         <div className="bg-plum">
-          <TornDivider className="text-cream" height={46} />
+          <TornDivider className="text-cream" height={30} />
         </div>
 
         <Behind />
 
         <div className="bg-berry">
-          <TornDivider className="text-cream" height={46} />
+          <TornDivider className="text-cream" height={30} />
           <Contact />
           <Footer />
         </div>

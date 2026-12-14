@@ -29,7 +29,7 @@ export function Cast() {
                   className={`h-full rounded-[1.5rem] p-3 ${i % 2 ? "rotate-[1.2deg]" : "rotate-[-1deg]"}`}
                   tilt={i % 2 ? 1.2 : -1}
                 >
-                  <Tape className={c.tape} label={c.nickname.split(" ")[1] ?? "story"} />
+                  <Tape className={c.tape} label={c.tag} />
 
                   <div className="relative aspect-[4/3] overflow-hidden rounded-[1.1rem]">
                     <img
@@ -50,6 +50,7 @@ export function Cast() {
                     <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-berry">
                       {c.sector}
                     </p>
+                    <p className="type-hand mt-1 text-lg leading-tight text-ink/55">{c.nickname}</p>
 
                     <div className="mt-4 space-y-2.5 text-[13px] leading-relaxed">
                       <p className="text-ink/55">

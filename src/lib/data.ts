@@ -22,6 +22,7 @@ export type CastMember = {
   index: string;
   brand: string;
   nickname: string;
+  tag: string;
   sector: string;
   image: string;
   imageAlt: string;
@@ -36,6 +37,7 @@ export const cast: CastMember[] = [
   {
     index: "01",
     brand: "Horleytech",
+    tag: "the comeback",
     nickname: "The seller who learned to teach",
     sector: "Tech retail — Lagos",
     image: horleytech,
@@ -53,6 +55,7 @@ export const cast: CastMember[] = [
   {
     index: "02",
     brand: "Pink Panda",
+    tag: "the glow-up",
     nickname: "The bakery that became a hangout",
     sector: "Hospitality & bakery — Accra",
     image: pinkpanda,
@@ -70,6 +73,7 @@ export const cast: CastMember[] = [
   {
     index: "03",
     brand: "Ananse Collective",
+    tag: "the reveal",
     nickname: "The studio that stepped out of the back room",
     sector: "Branding & design agency — Accra",
     image: ananse,

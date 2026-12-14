@@ -35,16 +35,17 @@ export function Tape({ className = "", label }: { className?: string; label?: st
 export function TornDivider({
   className = "",
   flip = false,
-  height = 52,
+  height = 30,
 }: {
   className?: string;
   flip?: boolean;
   height?: number;
 }) {
-  const pts = Array.from({ length: 49 }, (_, i) => {
-    const x = (i / 48) * 1440;
-    const y = 8 + ((i * 37) % 30);
-    return `L${x.toFixed(0)} ${y}`;
+  /* Fine, uneven teeth: a hand-cut edge, not a saw. */
+  const pts = Array.from({ length: 121 }, (_, i) => {
+    const x = (i / 120) * 1440;
+    const y = 10 + ((i * 29) % 7) + (i % 2 ? 9 : 0) + Math.sin(i * 1.7) * 3;
+    return `L${x.toFixed(0)} ${y.toFixed(1)}`;
   });
   const d = `M0 0 L1440 0 ${pts.reverse().join(" ")} Z`;
 
