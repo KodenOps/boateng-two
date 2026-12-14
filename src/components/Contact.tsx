@@ -23,7 +23,7 @@ export function Contact() {
         <Reveal>
           <p className="eyebrow inline-flex items-center gap-2 text-cream/70">
             <Spark className="h-3.5 w-3.5 text-butter" />
-            Chapter 06 — your turn
+            Chapter 07 — your turn
           </p>
           <h2 className="type-display mx-auto mt-5 max-w-3xl text-[clamp(2.5rem,7.6vw,5.4rem)] text-cream">
             Let&apos;s give your brand{" "}

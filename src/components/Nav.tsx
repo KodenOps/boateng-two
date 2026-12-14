@@ -6,7 +6,7 @@ const links = [
   { href: "#story", label: "Story" },
   { href: "#work", label: "The cast" },
   { href: "#powers", label: "Powers" },
-  { href: "#behind", label: "Behind the paper" },
+  { href: "#hall", label: "Hall of fame" },
 ];
 
 export function Nav({ email }: { email: string }) {

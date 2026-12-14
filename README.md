@@ -51,10 +51,14 @@ src/
     Powers.tsx            chapter 03, services
     Numbers.tsx           chapter 04, results
     Behind.tsx            chapter 05, the person
-    Contact.tsx           chapter 06, contact and footer
+    Hall.tsx              chapter 06, reels, results and design, with a lightbox
+    Contact.tsx           chapter 07, contact and footer
     paper.tsx             sheet, torn divider, tape, flower, stars
     interactive.tsx       magnetic buttons, tilt, paper burst, cursor
   lib/data.ts             all copy and numbers
+  lib/hall.ts             the hall of fame: 22 frames and their stories
+  assets/reels/           7 reels, 540px wide, with poster frames
+  assets/hall/            stat snapshots and design samples from the Canva page
 ```
 
 Change the copy in `src/lib/data.ts`. Change colours and paper shapes in `src/index.css`.

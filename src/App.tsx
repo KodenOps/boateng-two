@@ -9,6 +9,7 @@ import { Cast } from "./components/Cast";
 import { Powers } from "./components/Powers";
 import { Numbers } from "./components/Numbers";
 import { Behind } from "./components/Behind";
+import { Hall } from "./components/Hall";
 import { Contact, Footer } from "./components/Contact";
 import { Cursor } from "./components/interactive";
 import { TornDivider } from "./components/paper";
@@ -94,6 +95,8 @@ export default function App() {
         </div>
 
         <Behind />
+
+        <Hall />
 
         <div className="bg-berry">
           <TornDivider className="text-cream" height={30} />

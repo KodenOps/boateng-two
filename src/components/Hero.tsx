@@ -19,19 +19,6 @@ export function Hero({ email }: { email: string }) {
 
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7">
-          <motion.div
-            className="mb-6 inline-flex items-center gap-2 rounded-full border border-ink/15 bg-cream px-3.5 py-1.5 shadow-[3px_3px_0_0_rgba(42,16,48,0.12)]"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: EASE }}
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-berry opacity-70" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-berry" />
-            </span>
-            <span className="eyebrow text-[9px] text-ink/60">Paper edition · open for projects</span>
-          </motion.div>
-
           <h1 className="type-display text-[clamp(2.7rem,6.2vw,5.2rem)] text-ink">
             <MaskLine delay={0.05}>
               <span className="inline-flex flex-wrap items-baseline gap-x-4">
