@@ -20,7 +20,7 @@ export default function App() {
   const done = useCallback(() => setLoading(false), []);
 
   useEffect(() => {
-    document.title = "Sarah Ogunwale — cut from bright paper";
+    document.title = "Sarah Ogunwale — Social Media Creative & Editor";
   }, []);
 
   useEffect(() => {

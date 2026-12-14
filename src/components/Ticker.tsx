@@ -1,6 +1,6 @@
 import { Flower, Heart, Spark, Star } from "./Icons";
 
-const words = ["strategy", "story", "edits", "colour", "community", "a little chaos"];
+const words = ["strategy", "copy", "design", "video", "community", "reporting"];
 const icons = [Flower, Spark, Star, Heart];
 
 function Row({ dim = false }: { dim?: boolean }) {
@@ -32,7 +32,7 @@ export function Ticker() {
   );
 }
 
-const bits = ["no safe posts", "cut sharper", "say it warmer", "make them stay", "glue it with care"];
+const bits = ["clear hooks", "warmer words", "clean edits", "steady posting", "real numbers"];
 
 function BitRow({ dim = false }: { dim?: boolean }) {
   return (

@@ -10,14 +10,14 @@ export function Powers() {
           <div>
             <p className="eyebrow flex items-center gap-2 text-berry">
               <span className="h-[2px] w-8 bg-berry" />
-              Chapter 03 — the powers
+              Skills
             </p>
             <h2 className="type-display mt-4 text-[clamp(2.2rem,5.6vw,4.2rem)] text-ink">
               What I bring to the table
             </h2>
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-ink/60">
-            Five tools, one goal: make the brand impossible to ignore, and easy to love.
+            Five services. One goal: make the brand easy to notice and easy to like.
           </p>
         </Reveal>
 
@@ -64,7 +64,7 @@ export function Powers() {
               href="#contact"
               className="press flex h-full min-h-[13rem] flex-col justify-between rounded-[1.4rem] border border-ink bg-ink p-6 text-cream shadow-[6px_7px_0_0_rgba(42,16,48,0.16)]"
             >
-              <span className="eyebrow text-cream/50">the next chapter</span>
+              <span className="eyebrow text-cream/50">next step</span>
               <span>
                 <span className="type-display block text-3xl">Your brand here.</span>
                 <span className="mt-3 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-butter">

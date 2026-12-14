@@ -3,10 +3,11 @@ import { AnimatePresence, motion, useScroll, useSpring } from "motion/react";
 import { Flower, Menu, Close, ArrowRight } from "./Icons";
 
 const links = [
-  { href: "#story", label: "Story" },
-  { href: "#work", label: "The cast" },
-  { href: "#powers", label: "Powers" },
-  { href: "#hall", label: "Hall of fame" },
+  { href: "#story", label: "About" },
+  { href: "#powers", label: "Skills" },
+  { href: "#work", label: "Projects" },
+  { href: "#hall", label: "Results" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function Nav({ email }: { email: string }) {
@@ -44,7 +45,7 @@ export function Nav({ email }: { email: string }) {
             </span>
             <span className="leading-none">
               <span className="block font-display text-lg font-semibold text-ink">Sarah Ogunwale</span>
-              <span className="eyebrow block text-[9px] text-ink/50">cut &amp; glued with care</span>
+              <span className="eyebrow block text-[9px] text-ink/50">social media creative</span>
             </span>
           </a>
 
@@ -65,7 +66,7 @@ export function Nav({ email }: { email: string }) {
               href={`mailto:${email}`}
               className="press hidden items-center gap-2 rounded-full border border-ink/15 bg-butter px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em] text-ink sm:inline-flex"
             >
-              Say hi
+              Contact me
               <ArrowRight className="h-3.5 w-3.5" />
             </a>
             <button
@@ -105,7 +106,7 @@ export function Nav({ email }: { email: string }) {
                   href={`mailto:${email}`}
                   className="mt-2 rounded-2xl bg-berry px-4 py-3.5 text-center text-sm font-bold uppercase tracking-[0.14em] text-cream"
                 >
-                  Say hi
+                  Contact me
                 </a>
               </div>
             </motion.nav>

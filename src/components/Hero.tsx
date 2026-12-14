@@ -47,8 +47,8 @@ export function Hero({ email }: { email: string }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.55, ease: EASE }}
           >
-            I am a social media creative and editor. I cut brands into stories people stop for:
-            strategy, words, pictures and edits. Sharp on the details, warm in the voice.
+            I am a social media creative and editor in Lagos. I plan the calendar, write the
+            words, shoot and edit the videos, and read the numbers at the end of each month.
           </motion.p>
 
           <motion.div
@@ -70,7 +70,7 @@ export function Hero({ email }: { email: string }) {
               href="#work"
               className="press inline-flex items-center gap-2 rounded-full border border-ink/20 bg-cream px-6 py-4 text-[11px] font-bold uppercase tracking-[0.18em] text-ink/75"
             >
-              Meet the cast
+              See my work
               <span className="text-berry">↓</span>
             </a>
           </motion.div>
@@ -81,7 +81,7 @@ export function Hero({ email }: { email: string }) {
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.9 }}
           >
-            <span className="type-hand text-xl text-berry">yes, that girl who plans the post at 2am</span>
+            <span className="type-hand text-xl text-berry">six years of posts, plans and edits</span>
             <Scribble className="w-24 text-butter" />
           </motion.div>
         </div>
@@ -126,7 +126,7 @@ export function Hero({ email }: { email: string }) {
             <Sticker className="absolute -bottom-2 right-2" tilt={-6}>
               <span className="flex items-center gap-2 rounded-xl border border-ink/10 bg-cream px-3 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-ink/70 shadow-[4px_5px_0_0_rgba(42,16,48,0.14)]">
                 <Flower className="h-4 w-4 text-berry" />
-                story teller
+                storyteller
               </span>
             </Sticker>
 
@@ -141,7 +141,7 @@ export function Hero({ email }: { email: string }) {
 function PaperBurstTape() {
   return (
     <>
-      <Tape className="-top-1 bg-butter/85" label="the face" />
+      <Tape className="-top-1 bg-butter/85" label="Lagos" />
       <p className="type-hand absolute -bottom-9 left-1/2 -translate-x-1/2 whitespace-nowrap text-lg text-ink/70">
         Sarah Ogunwale — social media creative
       </p>

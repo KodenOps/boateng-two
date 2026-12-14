@@ -10,14 +10,14 @@ export function Cast() {
         <Reveal className="mb-12 max-w-2xl">
           <p className="eyebrow flex items-center gap-2 text-berry">
             <span className="h-[2px] w-8 bg-berry" />
-            Chapter 02 — the cast
+            Projects
           </p>
           <h2 className="type-display mt-4 text-[clamp(2.2rem,5.6vw,4.2rem)] text-ink">
             Three brands. Three <span className="italic text-berry">turnarounds.</span>
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink/65">
-            Same girl, same scissors. Each brand needed a different story: one taught more,
-            one felt warmer, one stepped into the light.
+            Each brand had good work and a weak feed. Each one needed a different plan. Here is
+            what changed, and what the numbers say.
           </p>
         </Reveal>
 
@@ -85,7 +85,7 @@ export function Cast() {
 
         <Reveal delay={0.1} className="mt-10 text-center">
           <p className="type-hand text-2xl text-ink/60">
-            and yes — the numbers are real, taken from the accounts.
+            The numbers come straight from the client accounts.
           </p>
         </Reveal>
       </div>

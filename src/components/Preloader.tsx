@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { Flower, Spark } from "./Icons";
 
-const steps = ["cutting the paper", "gluing the letters", "sharpening the scissors", "adding colour"];
+const steps = ["reading the brief", "writing the hooks", "editing the video", "checking the numbers"];
 
 export function Preloader({ onDone }: { onDone: () => void }) {
   const reduce = useReducedMotion();
@@ -74,7 +74,7 @@ export function Preloader({ onDone }: { onDone: () => void }) {
           />
         </div>
 
-        <p className="eyebrow mt-6 text-ink/45">Sarah Ogunwale · paper edition</p>
+        <p className="eyebrow mt-6 text-ink/45">Sarah Ogunwale · social media creative</p>
       </div>
     </motion.div>
   );

@@ -10,10 +10,10 @@ export function Behind() {
         <Reveal className="max-w-2xl">
           <p className="eyebrow flex items-center gap-2 text-berry">
             <span className="h-[2px] w-8 bg-berry" />
-            Chapter 05 — behind the paper
+            Experience
           </p>
           <h2 className="type-display mt-4 text-[clamp(2.2rem,5.6vw,4.2rem)] text-ink">
-            The girl behind the grid
+            A little more about me
           </h2>
         </Reveal>
 
@@ -26,9 +26,9 @@ export function Behind() {
                 every post is a chance to keep it.
               </p>
               <p className="text-[15px] leading-relaxed text-ink/60">
-                I work with teams that care about the small things: a sharper cut, a warmer
-                sentence, a plan that does not fall apart on week three. I bring the strategy
-                and the scissors.
+                I work with teams that care about small things: a clearer hook, a warmer
+                caption, a plan that still holds in week three. I bring the strategy and the
+                edits.
               </p>
 
               <div className="flex flex-wrap gap-2 pt-2">
@@ -57,13 +57,13 @@ export function Behind() {
 
           <Reveal delay={0.1} className="lg:col-span-5">
             <Sheet className="rotate-[1.5deg] rounded-[1.5rem] p-6" tilt={1.5}>
-              <Tape className="bg-rose" label="kept in a shoebox" />
+              <Tape className="bg-rose" label="certificates" />
               <div className="mb-4 flex items-center gap-3">
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-mint text-ink">
                   <Flower className="h-5 w-5" />
                 </span>
                 <div>
-                  <h3 className="font-display text-xl font-semibold text-ink">Paper proof</h3>
+                  <h3 className="font-display text-xl font-semibold text-ink">Certificates</h3>
                   <p className="text-[11px] uppercase tracking-[0.14em] text-ink/45">
                     certificates &amp; courses
                   </p>

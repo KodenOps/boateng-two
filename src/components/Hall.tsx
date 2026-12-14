@@ -26,19 +26,19 @@ export function Hall() {
           <div className="max-w-xl">
             <p className="eyebrow flex items-center gap-2 text-berry">
               <span className="h-[2px] w-8 bg-berry" />
-              Chapter 06 — the hall of fame
+              Selected work
             </p>
             <h2 className="type-display mt-4 text-[clamp(2.2rem,5.6vw,4.2rem)] text-ink">
-              Everything I have cut,
+              Reels, results and design,
               <br />
               <span className="relative inline-block">
-                <span className="relative z-10 italic">pinned up.</span>
+                <span className="relative z-10 italic">all in one place.</span>
                 <span className="absolute inset-x-0 bottom-[0.1em] -z-0 h-[0.3em] -rotate-1 bg-rose" />
               </span>
             </h2>
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-ink/60">
-            Reels, real numbers and design work. Tap any frame to read the story behind it.
+            Real videos, real numbers and design work. Tap any frame to read how it was made.
           </p>
         </Reveal>
 
@@ -127,7 +127,7 @@ export function Hall() {
         <Reveal className="mt-6 flex items-center justify-center gap-2">
           <Spark className="h-4 w-4 text-berry" />
           <p className="type-hand text-xl text-ink/60">
-            every frame is real client work, taken from my Canva portfolio
+            Every piece here is real client work.
           </p>
         </Reveal>
       </div>

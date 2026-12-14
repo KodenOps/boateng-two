@@ -16,10 +16,10 @@ export function Numbers() {
           <div>
             <p className="eyebrow flex items-center gap-2 text-rose">
               <span className="h-[2px] w-8 bg-rose" />
-              Chapter 04 — the receipts
+              Results
             </p>
             <h2 className="type-display mt-4 text-[clamp(2.2rem,5.6vw,4.2rem)]">
-              The receipts, on paper.
+              One year of work, in numbers.
             </h2>
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-cream/60">

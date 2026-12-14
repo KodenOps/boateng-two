@@ -11,7 +11,7 @@ export function Story() {
           <div>
             <p className="eyebrow flex items-center gap-2 text-berry">
               <span className="h-[2px] w-8 bg-berry" />
-              Chapter 01 — the origin
+              About
             </p>
             <h2 className="type-display mt-4 max-w-2xl text-[clamp(2.2rem,5.6vw,4.2rem)] text-ink">
               Every brand has a story.

@@ -23,7 +23,7 @@ export function Contact() {
         <Reveal>
           <p className="eyebrow inline-flex items-center gap-2 text-cream/70">
             <Spark className="h-3.5 w-3.5 text-butter" />
-            Chapter 07 — your turn
+            Contact
           </p>
           <h2 className="type-display mx-auto mt-5 max-w-3xl text-[clamp(2.5rem,7.6vw,5.4rem)] text-cream">
             Let&apos;s give your brand{" "}
@@ -33,8 +33,8 @@ export function Contact() {
             </span>
           </h2>
           <p className="mx-auto mt-6 max-w-md text-[15px] leading-relaxed text-cream/75">
-            Tell me what the brand is, who it serves, and what it wants to be when it grows up.
-            I will bring the scissors.
+            Tell me about the brand, the people it serves, and where you want it to go. I will
+            send back a plan.
           </p>
         </Reveal>
 
@@ -94,7 +94,7 @@ export function Footer() {
           </div>
         </div>
 
-        <p className="type-hand text-lg text-cream/60">cut, glued and written by hand</p>
+        <p className="type-hand text-lg text-cream/60">written and designed by me</p>
 
         <a
           href="#top"
@@ -105,7 +105,7 @@ export function Footer() {
         </a>
       </div>
       <p className="mx-auto mt-6 max-w-6xl text-center text-[10px] uppercase tracking-[0.16em] text-cream/25 sm:text-left">
-        © {new Date().getFullYear()} {contact.name} · paper edition
+        © {new Date().getFullYear()} {contact.name}
       </p>
     </footer>
   );
