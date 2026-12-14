@@ -24,7 +24,7 @@ export function Hero({ email }: { email: string }) {
               <span className="inline-flex flex-wrap items-baseline gap-x-4">
                 Hi, I&apos;m
                 <span className="relative inline-block -rotate-2 bg-berry px-4 pb-2 pt-1.5 text-cream shadow-[6px_7px_0_0_rgba(42,16,48,0.16)]">
-                  Mary.
+                  Sarah.
                   <Spark className="absolute -right-3 -top-3 h-6 w-6 text-butter" />
                 </span>
               </span>
@@ -99,7 +99,7 @@ export function Hero({ email }: { email: string }) {
             <div className="relative aspect-square overflow-hidden rounded-full border-[7px] border-cream shadow-[10px_12px_0_0_rgba(42,16,48,0.16)]">
               <img
                 src={portrait}
-                alt="Portrait of Mary Boateng"
+                alt="Portrait of Sarah Ogunwale"
                 className="h-full w-full scale-[1.02] object-cover object-[50%_18%]"
               />
               <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-berry/25 via-transparent to-transparent" />
@@ -143,7 +143,7 @@ function PaperBurstTape() {
     <>
       <Tape className="-top-1 bg-butter/85" label="the face" />
       <p className="type-hand absolute -bottom-9 left-1/2 -translate-x-1/2 whitespace-nowrap text-lg text-ink/70">
-        Mary Boateng — social media creative
+        Sarah Ogunwale — social media creative
       </p>
     </>
   );

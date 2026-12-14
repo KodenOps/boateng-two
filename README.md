@@ -1,8 +1,8 @@
-# Boateng Two — paper edition
+# Sarah Ogunwale — paper edition
 
-A second portfolio for Mary Boateng, a social media creative and editor.
+A paper-cut portfolio for Sarah Ogunwale, a social media creative and editor in Lagos.
 The look is cut paper: torn edges, hard shadows, cut-out letters and stickers.
-The page tells her story in six chapters.
+The page tells her story in seven chapters.
 
 The first portfolio lives in a separate repo. This repo is separate on purpose.
 

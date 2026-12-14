@@ -74,7 +74,7 @@ export function Preloader({ onDone }: { onDone: () => void }) {
           />
         </div>
 
-        <p className="eyebrow mt-6 text-ink/45">Mary Boateng · paper edition</p>
+        <p className="eyebrow mt-6 text-ink/45">Sarah Ogunwale · paper edition</p>
       </div>
     </motion.div>
   );

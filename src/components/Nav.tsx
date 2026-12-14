@@ -38,12 +38,12 @@ export function Nav({ email }: { email: string }) {
               : "border-transparent bg-transparent"
           }`}
         >
-          <a href="#top" className="group flex items-center gap-2.5" aria-label="Mary Boateng, top of page">
+          <a href="#top" className="group flex items-center gap-2.5" aria-label="Sarah Ogunwale, top of page">
             <span className="grid h-9 w-9 place-items-center rounded-full bg-berry text-cream transition-transform duration-500 group-hover:rotate-12">
               <Flower className="h-5 w-5" />
             </span>
             <span className="leading-none">
-              <span className="block font-display text-lg font-semibold text-ink">Mary Boateng</span>
+              <span className="block font-display text-lg font-semibold text-ink">Sarah Ogunwale</span>
               <span className="eyebrow block text-[9px] text-ink/50">cut &amp; glued with care</span>
             </span>
           </a>

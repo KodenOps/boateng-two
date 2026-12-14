@@ -1,20 +1,20 @@
-import horleytech from "../assets/horleytech.jpg";
-import pinkpanda from "../assets/pinkpanda.jpg";
-import ananse from "../assets/ananse.jpg";
-import mary from "../assets/mary.webp";
+import glowside from "../assets/glowside.webp";
+import wura from "../assets/wura.webp";
+import itan from "../assets/itan.webp";
+import sarah from "../assets/sarah.webp";
 
 export const contact = {
-  name: "Mary Boateng",
+  name: "Sarah Ogunwale",
   role: "Social Media Creative & Editor",
-  email: "themaryboat@gmail.com",
-  phone: "+234 708 480 7465",
-  tel: "+2347084807465",
-  whatsapp: "https://wa.me/2347084807465",
-  base: "West Africa",
+  email: "sarah.ogunwale.creates@gmail.com",
+  phone: "+234 812 447 9063",
+  tel: "+2348124479063",
+  whatsapp: "https://wa.me/2348124479063",
+  base: "Lagos, Nigeria",
   instagram: "https://www.instagram.com/",
 };
 
-export const portrait = mary;
+export const portrait = sarah;
 
 export type Metric = { label: string; value: number; suffix?: string };
 
@@ -36,14 +36,14 @@ export type CastMember = {
 export const cast: CastMember[] = [
   {
     index: "01",
-    brand: "Horleytech",
-    tag: "the comeback",
-    nickname: "The seller who learned to teach",
-    sector: "Tech retail — Lagos",
-    image: horleytech,
-    imageAlt: "Gadgets and accessories arranged on a dark surface",
+    brand: "Glowside",
+    tag: "the glow-up",
+    nickname: "The serum brand that learned to teach",
+    sector: "Skincare & wellness — Lagos",
+    image: glowside,
+    imageAlt: "A serum bottle, a cream jar and dried flowers on a blush background",
     once: "Every post was a price tag. The feed sold, but it never spoke.",
-    now: "Now it shares tech tips and device care. People save the posts, then buy.",
+    now: "Now it shares skin routines and honest answers. People save the posts, then buy.",
     metrics: [
       { label: "Impressions", value: 101, suffix: "K" },
       { label: "Engagement", value: 25, suffix: "K" },
@@ -54,12 +54,12 @@ export const cast: CastMember[] = [
   },
   {
     index: "02",
-    brand: "Pink Panda",
-    tag: "the glow-up",
+    brand: "Bakes by Wura",
+    tag: "the hangout",
     nickname: "The bakery that became a hangout",
-    sector: "Hospitality & bakery — Accra",
-    image: pinkpanda,
-    imageAlt: "Hands lifting a pastry in a warm cafe",
+    sector: "Bakery & café — Lagos",
+    image: wura,
+    imageAlt: "Hands lifting a cinnamon roll over a café counter",
     once: "Pretty pastries, flat photos. The feed looked like a menu, not a place.",
     now: "Now people sit in the frame. Warm captions, real talk, more comments.",
     metrics: [
@@ -72,12 +72,12 @@ export const cast: CastMember[] = [
   },
   {
     index: "03",
-    brand: "Ananse Collective",
+    brand: "Ìtàn Studio",
     tag: "the reveal",
     nickname: "The studio that stepped out of the back room",
-    sector: "Branding & design agency — Accra",
-    image: ananse,
-    imageAlt: "African inspired prints and design tools on a studio desk",
+    sector: "Animation & illustration — Abuja",
+    image: itan,
+    imageAlt: "Colour swatches, paint pots and printed posters on a studio desk",
     once: "So much talent, no plan to show it. The best work stayed in the studio.",
     now: "Now the illustrators and animators are the story. Live sessions, real talk.",
     metrics: [
@@ -147,28 +147,28 @@ export const chapters = [
   {
     no: "01",
     role: "Social Media Manager",
-    place: "Horleytech",
+    place: "Glowside",
     city: "Lagos",
-    line: "Learned that a shop can also be a teacher.",
+    line: "Learned that a skincare label can also be a teacher.",
   },
   {
     no: "02",
     role: "Social Media Marketer",
-    place: "DataFluent Academy",
+    place: "Halcyon Academy",
     city: "Abuja",
     line: "Turned lessons into content people finish watching.",
   },
   {
     no: "03",
     role: "Digital Strategist",
-    place: "Ananse Collective",
-    city: "Accra",
+    place: "Ìtàn Studio",
+    city: "Abuja",
     line: "Gave the makers a microphone and a plan.",
   },
   {
     no: "04",
     role: "Digital Marketing Assistant",
-    place: "ErrandMedia",
+    place: "Brightpost Media",
     city: "Lagos",
     line: "Where the first small posts became a habit.",
   },
