@@ -13,12 +13,11 @@ const kindLabels: Record<HallKind, string> = {
 };
 
 export function Hall() {
-  const [filter, setFilter] = useState<"all" | HallKind>("all");
+  const [filter, setFilter] = useState<HallKind>("reel");
   const [active, setActive] = useState<HallItem | null>(null);
 
-  const items = filter === "all" ? hallItems : hallItems.filter((i) => i.kind === filter);
-  const count = (id: "all" | HallKind) =>
-    id === "all" ? hallItems.length : hallItems.filter((i) => i.kind === id).length;
+  const items = hallItems.filter((i) => i.kind === filter);
+  const count = (id: HallKind) => hallItems.filter((i) => i.kind === id).length;
 
   return (
     <section id="hall" className="relative px-5 py-20 md:px-10 md:py-28">

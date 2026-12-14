@@ -44,8 +44,7 @@ export type HallItem = {
   shape: "tall" | "wide" | "square";
 };
 
-export const hallFilters: { id: "all" | HallKind; label: string }[] = [
-  { id: "all", label: "Everything" },
+export const hallFilters: { id: HallKind; label: string }[] = [
   { id: "reel", label: "Reels" },
   { id: "stat", label: "Results" },
   { id: "design", label: "Design" },
