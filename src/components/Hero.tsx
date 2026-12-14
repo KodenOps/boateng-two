@@ -101,7 +101,7 @@ export function Hero({ email }: { email: string }) {
 
         {/* portrait in a paper flower */}
         <motion.div
-          className="relative mx-auto w-[min(80vw,25rem)] lg:col-span-5"
+          className="relative mx-auto w-[min(76vw,25rem)] lg:col-span-5"
           initial={{ opacity: 0, scale: 0.94, rotate: -3 }}
           animate={{ opacity: 1, scale: 1, rotate: 0 }}
           transition={{ duration: 1.1, delay: 0.3, ease: EASE }}
@@ -121,7 +121,7 @@ export function Hero({ email }: { email: string }) {
           </PaperBurst>
 
           <Parallax distance={14} className="absolute -inset-2 z-20">
-            <Sticker className="absolute -left-6 top-8 md:-left-10" tilt={-12}>
+            <Sticker className="absolute -left-1 top-8 md:-left-10" tilt={-12}>
               <span className="grid h-20 w-20 place-items-center rounded-full border border-ink/10 bg-lilac text-center text-[9px] font-bold uppercase leading-tight tracking-[0.1em] text-ink shadow-[4px_5px_0_0_rgba(42,16,48,0.18)]">
                 open
                 <br />
